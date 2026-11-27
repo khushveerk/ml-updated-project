@@ -1,0 +1,8 @@
+Metric,Thin-file,Bureau-scored
+Subgroup size (n),"26,010","20,621"
+Observed default rate,"22.9% [22.4, 23.5]","20.2% [19.6, 20.7]"
+Model-flagged / rejection rate,"61.4% [60.9, 62.0]","35.8% [35.1, 36.5]"
+False positive rate (FPR),"58.5% [57.8, 59.2]","31.5% [30.8, 32.3]"
+True positive rate (recall),"71.2% [70.2, 72.4]","52.7% [51.0, 54.2]"
+Approval (selection) rate,"38.6% [38.0, 39.1]","64.2% [63.5, 64.9]"
+Disparate impact ratio (DIR),"0.601 [0.590, 0.612]",1.000 (reference)

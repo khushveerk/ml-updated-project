@@ -1,0 +1,2 @@
+Model,Test ROC-AUC,Thin-file approval rate,Scored approval rate,Thin-file FPR,Scored FPR,DIR
+LR without bureau score and thin-file flag,0.613,41.8%,58.5%,55.2%,37.7%,0.714

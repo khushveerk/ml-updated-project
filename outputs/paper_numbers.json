@@ -1,0 +1,114 @@
+{
+  "n_total": 233154,
+  "n_raw_columns": 41,
+  "n_train": 186523,
+  "n_test": 46631,
+  "default_rate": 0.2170711203753742,
+  "n_defaults": 50611,
+  "n_non_defaults": 182543,
+  "train_positives": 40489,
+  "test_positives": 10122,
+  "thin_file_share_all": 0.5566492532832377,
+  "n_thin_test": 26010,
+  "n_scored_test": 20621,
+  "features_used": [
+    "disbursed_amount",
+    "asset_cost",
+    "ltv",
+    "Age",
+    "PERFORM_CNS.SCORE",
+    "PRI.NO.OF.ACCTS",
+    "PRI.ACTIVE.ACCTS",
+    "PRI.OVERDUE.ACCTS",
+    "PRI.CURRENT.BALANCE",
+    "PRI.SANCTIONED.AMOUNT",
+    "PRI.DISBURSED.AMOUNT",
+    "PRIMARY.INSTAL.AMT",
+    "NEW.ACCTS.IN.LAST.SIX.MONTHS",
+    "DELINQUENT.ACCTS.IN.LAST.SIX.MONTHS",
+    "NO.OF_INQUIRIES",
+    "Avg_Loan_Tenure_Months",
+    "Credit_History_Months",
+    "Employment_Salaried",
+    "Employment_SelfEmployed",
+    "Employment_Missing",
+    "Is_Thin_File"
+  ],
+  "features_skipped": [],
+  "seed": 42,
+  "quick_mode": false,
+  "best_params": {
+    "Logistic Regression (balanced)": "C=10.0, penalty=l1",
+    "Gaussian Naive Bayes": "var_smoothing=1e-07",
+    "Decision Tree (balanced)": "max_depth=8, min_samples_leaf=100",
+    "k-NN": "metric=manhattan, n_neighbors=51",
+    "Perceptron (balanced)": "alpha=0.001, penalty=elasticnet",
+    "MLP": "alpha=0.0001, hidden_layer_sizes=(64,)"
+  },
+  "fairness": {
+    "thin": {
+      "n": 26010,
+      "default_rate": 0.22918108419838523,
+      "flag_rate": 0.6141484044598231,
+      "fpr": 0.5849169534640132,
+      "tpr": 0.7124643516188559,
+      "approval_rate": 0.3858515955401769
+    },
+    "scored": {
+      "n": 20621,
+      "default_rate": 0.20178458852625963,
+      "flag_rate": 0.3577421075602541,
+      "fpr": 0.31506682867557717,
+      "tpr": 0.5265561163181928,
+      "approval_rate": 0.642257892439746
+    },
+    "dir": 0.6007736145903041
+  },
+  "fairness_dir_ci": [
+    0.5896248978846457,
+    0.6123928847363613
+  ],
+  "default_rate_gap_thin_minus_scored": 0.027396495672125598,
+  "default_rate_gap_ci": [
+    0.01944548830563836,
+    0.03528262097643262
+  ],
+  "ablation": {
+    "thin": {
+      "n": 26010,
+      "default_rate": 0.22918108419838523,
+      "flag_rate": 0.5820453671664745,
+      "fpr": 0.5520973614644122,
+      "tpr": 0.6827713470894146,
+      "approval_rate": 0.4179546328335255
+    },
+    "scored": {
+      "n": 20621,
+      "default_rate": 0.20178458852625963,
+      "flag_rate": 0.4148683381019349,
+      "fpr": 0.3767314702308627,
+      "tpr": 0.5657293919730834,
+      "approval_rate": 0.5851316618980651
+    },
+    "dir": 0.7142916031543286
+  },
+  "ablation_auc": 0.6134900292738541,
+  "paired_auc_lr_vs_mlp": {
+    "auc_lr": 0.6201997941257879,
+    "auc_mlp": 0.6237117078785006,
+    "diff_lr_minus_mlp": -0.003593518122904034,
+    "ci": [
+      -0.006142381845458869,
+      -0.0008761356016157274
+    ]
+  },
+  "majority_baseline_accuracy": 0.7829340996332912,
+  "bootstrap_resamples": 500,
+  "versions": {
+    "python": "3.12.1",
+    "sklearn": "1.9.1",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "runtime_seconds": 435.3
+}

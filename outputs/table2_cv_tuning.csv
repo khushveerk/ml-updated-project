@@ -1,0 +1,7 @@
+Model,Grid,Best parameters,CV ROC-AUC (mean ± sd),CV Recall (mean ± sd),CV F1 (mean ± sd),Trained on
+Logistic Regression (balanced),"C in [0.01, 0.1, 1.0, 10.0]; penalty in ['l1', 'l2']","C=10.0, penalty=l1",0.627 ± 0.003,0.647 ± 0.005,0.392 ± 0.002,"186,523"
+Gaussian Naive Bayes,"var_smoothing in [1e-09, 1e-08, 1e-07]",var_smoothing=1e-07,0.605 ± 0.006,0.592 ± 0.008,0.376 ± 0.005,"186,523"
+Decision Tree (balanced),"max_depth in [4, 6, 8, 12]; min_samples_leaf in [20, 50, 100]","max_depth=8, min_samples_leaf=100",0.615 ± 0.004,0.632 ± 0.013,0.385 ± 0.002,"186,523"
+k-NN,"n_neighbors in [15, 31, 51]; metric in ['euclidean', 'manhattan']","metric=manhattan, n_neighbors=51",0.608 ± 0.002,0.004 ± 0.001,0.008 ± 0.002,"30,000 (subsample)"
+Perceptron (balanced),"alpha in [0.0001, 0.001, 0.01]; penalty in [None, 'l2', 'elasticnet']","alpha=0.001, penalty=elasticnet",0.562 ± 0.032,0.532 ± 0.397,0.250 ± 0.152,"186,523"
+MLP,"hidden_layer_sizes in [(64,), (64, 32)]; alpha in [0.0001, 0.01]","alpha=0.0001, hidden_layer_sizes=(64,)",0.631 ± 0.003,0.007 ± 0.002,0.013 ± 0.004,"186,523"
